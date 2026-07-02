@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- SEO Meta Tags -->
+  <title>SN Sagar | Python & Full Stack Developer Portfolio</title>
+  <meta name="description" content="SN Sagar - Computer Science Graduate, Python Developer, Full Stack Developer, and Data Analytics Enthusiast. Explore projects, skills, experience, and contact information.">
+  <meta name="keywords" content="SN Sagar, Python Developer, Full Stack Developer, Web Developer, Portfolio, Bengaluru, Software Engineer">
+  <meta name="author" content="SN Sagar">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://snsagar.dev/">
+
+  <!-- Open Graph Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SN Sagar | Python & Full Stack Developer">
+  <meta property="og:description" content="Professional portfolio of SN Sagar - Python Developer, Full Stack Developer, and aspiring Software Engineer.">
+  <meta property="og:url" content="https://snsagar.dev/">
+  <meta property="og:image" content="assets/images/profile-placeholder.svg">
+  <meta property="og:locale" content="en_IN">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SN Sagar | Developer Portfolio">
+  <meta name="twitter:description" content="Python & Full Stack Developer portfolio showcasing projects and skills.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- AOS Animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "SN Sagar",
+    "jobTitle": "Python Developer & Full Stack Developer",
+    "url": "https://snsagar.dev",
+    "email": "snsagar85@gmail.com",
+    "telephone": "+917676750352",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Bengaluru",
+      "addressRegion": "Karnataka",
+      "addressCountry": "IN"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/sagar-sn-6085b3378",
+      "https://github.com/SNSagar1217"
+    ],
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Jain University"
+    },
+    "knowsAbout": ["Python", "JavaScript", "Full Stack Development", "Data Analytics", "Flask", "Django"]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader" class="loader-screen" aria-hidden="true">
+    <div class="loader-content">
+      <div class="loader-ring"></div>
+      <p class="loader-text">SN Sagar</p>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Bar -->
+  <div id="scrollProgress" class="scroll-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+
+  <!-- Sticky Navigation -->
+  <nav id="navbar" class="navbar navbar-expand-lg fixed-top glass-nav">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#hero">
+        <span class="brand-accent">S</span>N Sagar
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link active" href="#hero">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-2">
+            <button id="themeToggle" class="btn theme-toggle" aria-label="Toggle dark mode">
+              <i class="bi bi-moon-fill" id="themeIcon"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="mainContent" class="page-content">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section section-padding">
+      <div id="particles-js" class="particles-bg" aria-hidden="true"></div>
+      <div class="hero-gradient"></div>
+      <div class="container position-relative">
+        <div class="row align-items-center min-vh-100 py-5">
+          <div class="col-lg-7" data-aos="fade-right" data-aos-duration="800">
+            <p class="hero-greeting mb-2">Hello, I'm</p>
+            <h1 class="hero-name mb-3">SN SAGAR</h1>
+            <p class="hero-subtitle mb-2">Computer Science Graduate</p>
+            <div class="typing-wrapper mb-4">
+              <span class="typing-prefix">I'm a </span>
+              <span id="typingText" class="typing-text"></span>
+              <span class="typing-cursor">|</span>
+            </div>
+            <div class="hero-buttons d-flex flex-wrap gap-3 mb-4">
+              <a href="assets/resume/SN_Sagar_Resume.pdf" class="btn btn-primary-custom" download>
+                <i class="bi bi-download me-2"></i>Download Resume
+              </a>
+              <a href="#projects" class="btn btn-outline-custom smooth-scroll">
+                <i class="bi bi-folder2-open me-2"></i>View Projects
+              </a>
+              <a href="#contact" class="btn btn-outline-custom smooth-scroll">
+                <i class="bi bi-envelope me-2"></i>Contact Me
+              </a>
+            </div>
+            <div class="social-links">
+              <a href="https://www.linkedin.com/in/sagar-sn-6085b3378" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <i class="bi bi-linkedin"></i>
+              </a>
+              <a href="https://github.com/SNSagar1217" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <i class="bi bi-github"></i>
+              </a>
+              <a href="mailto:snsagar85@gmail.com" aria-label="Email">
+                <i class="bi bi-envelope-fill"></i>
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-5 text-center mt-5 mt-lg-0" data-aos="fade-left" data-aos-duration="800" data-aos-delay="200">
+            <div class="profile-wrapper">
+              <div class="profile-ring"></div>
+              <div class="profile-ring profile-ring-2"></div>
+              <img
+                src="assets/images/profile-placeholder.svg"
+                alt="SN Sagar - Profile Photo"
+                class="profile-image"
+                loading="lazy"
+                width="320"
+                height="320"
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center mb-5" data-aos="fade-up">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Who I Am</h2>
+        </div>
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6" data-aos="fade-right">
+            <div class="glass-card about-card">
+              <p class="about-text">
+                I am a BSC student with a strong passion for Software Development, Python Programming,
+                Full Stack Development, Data Analytics, and Web Technologies. I enjoy building
+                real-world applications, solving problems, and continuously learning new technologies.
+                My goal is to contribute to innovative software solutions while growing as a
+                professional software engineer.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left">
+            <div class="row g-4">
+              <div class="col-6">
+                <div class="stat-card glass-card text-center">
+                  <div class="stat-icon"><i class="bi bi-kanban"></i></div>
+                  <h3 class="stat-number" data-count="5">0</h3>
+                  <p class="stat-label">Projects Completed</p>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="stat-card glass-card text-center">
+                  <div class="stat-icon"><i class="bi bi-briefcase"></i></div>
+                  <h3 class="stat-number" data-count="3">0</h3>
+                  <p class="stat-label">Internships</p>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="stat-card glass-card text-center">
+                  <div class="stat-icon"><i class="bi bi-award"></i></div>
+                  <h3 class="stat-number" data-count="5">0</h3>
+                  <p class="stat-label">Certifications</p>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="stat-card glass-card text-center">
+                  <div class="stat-icon"><i class="bi bi-mortarboard"></i></div>
+                  <h3 class="stat-number" data-count="8.2" data-decimal="true">0</h3>
+                  <p class="stat-label">CGPA</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section-padding bg-section">
+      <div class="container">
+        <div class="section-header text-center mb-5" data-aos="fade-up">
+          <span class="section-tag">Skills</span>
+          <h2 class="section-title">Technical Expertise</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+            <div class="glass-card skill-category h-100">
+              <h4><i class="bi bi-code-slash me-2"></i>Programming</h4>
+              <div class="skill-item">
+                <div class="skill-info"><span>Python</span><span>90%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="90"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>Java</span><span>75%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="75"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="glass-card skill-category h-100">
+              <h4><i class="bi bi-globe me-2"></i>Web</h4>
+              <div class="skill-item">
+                <div class="skill-info"><span>HTML / CSS / JS</span><span>88%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="88"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>Bootstrap</span><span>85%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>WordPress</span><span>70%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="70"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="glass-card skill-category h-100">
+              <h4><i class="bi bi-server me-2"></i>Backend</h4>
+              <div class="skill-item">
+                <div class="skill-info"><span>Flask</span><span>82%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="82"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>Django</span><span>78%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="78"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+            <div class="glass-card skill-category h-100">
+              <h4><i class="bi bi-database me-2"></i>Database</h4>
+              <div class="skill-item">
+                <div class="skill-info"><span>MySQL</span><span>80%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="80"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>MongoDB</span><span>72%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="72"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="glass-card skill-category h-100">
+              <h4><i class="bi bi-bar-chart-line me-2"></i>Data Analytics</h4>
+              <div class="skill-item">
+                <div class="skill-info"><span>Power BI / Excel</span><span>85%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>Pandas / NumPy</span><span>80%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="80"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="glass-card skill-category h-100">
+              <h4><i class="bi bi-people me-2"></i>Soft Skills</h4>
+              <div class="soft-skills">
+                <span class="skill-tag">Public Speaking</span>
+                <span class="skill-tag">Communication</span>
+                <span class="skill-tag">Teamwork</span>
+                <span class="skill-tag">Problem Solving</span>
+                <span class="skill-tag">Leadership</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center mb-5" data-aos="fade-up">
+          <span class="section-tag">Experience</span>
+          <h2 class="section-title">Work & Internships</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-card">
+              <div class="timeline-header">
+                <h4>AU Multidimensional Solutions Pvt Ltd</h4>
+                <span class="timeline-badge">Hybrid</span>
+              </div>
+              <p class="timeline-role">Full Stack Developer Intern</p>
+              <p class="timeline-date"><i class="bi bi-calendar3 me-2"></i>March 2024 – June 2024</p>
+              <ul class="timeline-list">
+                <li>Frontend Optimization</li>
+                <li>Website Development</li>
+                <li>Version Control</li>
+                <li>Deployment Support</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-card">
+              <div class="timeline-header">
+                <h4>Codit</h4>
+                <span class="timeline-badge">Remote</span>
+              </div>
+              <p class="timeline-role">Python Programming Virtual Intern</p>
+              <p class="timeline-date"><i class="bi bi-calendar3 me-2"></i>July 2024 – August 2024</p>
+              <ul class="timeline-list">
+                <li>Python Development</li>
+                <li>Problem Solving</li>
+                <li>Application Development</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-card">
+              <div class="timeline-header">
+                <h4>Accenture Nordics</h4>
+                <span class="timeline-badge">Simulation</span>
+              </div>
+              <p class="timeline-role">Software Engineering Simulation</p>
+              <p class="timeline-date"><i class="bi bi-calendar3 me-2"></i>Professional Program</p>
+              <p class="timeline-subtitle">Skills Learned:</p>
+              <ul class="timeline-list">
+                <li>Agile Methodology</li>
+                <li>Debugging</li>
+                <li>SDLC & Waterfall</li>
+                <li>Analysis</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-padding bg-section">
+      <div class="container">
+        <div class="section-header text-center mb-5" data-aos="fade-up">
+          <span class="section-tag">Projects</span>
+          <h2 class="section-title">Featured Work</h2>
+        </div>
+        <div class="row g-4 justify-content-center">
+          <div class="col-lg-8" data-aos="fade-up">
+            <article class="glass-card project-card">
+              <div class="project-header">
+                <div class="project-icon">
+                  <i class="bi bi-geo-alt-fill"></i>
+                </div>
+                <div>
+                  <h3>Crime Hotspot Locator</h3>
+                  <p class="project-role">Frontend Designer & Tester</p>
+                </div>
+              </div>
+              <p class="project-desc">
+                Developed a web application that identifies crime hotspot locations and visualizes
+                them using Google Maps API.
+              </p>
+              <div class="project-tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Python</span>
+                <span>Google Maps API</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-outline-custom btn-sm" disabled title="Coming Soon">
+                  <i class="bi bi-box-arrow-up-right me-1"></i>Live Demo
+                </button>
+                <a href="https://github.com/Nithu170/Crime-Hotspot-Locator" target="_blank" rel="noopener noreferrer" class="btn btn-primary-custom btn-sm">
+                  <i class="bi bi-github me-1"></i>GitHub
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center mb-5" data-aos="fade-up">
+          <span class="section-tag">Education</span>
+          <h2 class="section-title">Academic Background</h2>
+        </div>
+        <div class="timeline education-timeline">
+          <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-card">
+              <h4>Jain University</h4>
+              <p class="timeline-role">Bachelor of Computer Applications</p>
+              <p class="timeline-date">CGPA: <strong>8.2</strong> · Completed: 2023</p>
+            </div>
+          </div>
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-card">
+              <h4>Vedantha College</h4>
+              <p class="timeline-role">Higher Secondary</p>
+              <p class="timeline-date">Score: <strong>71%</strong></p>
+            </div>
+          </div>
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-card">
+              <h4>Dayananda Sagar International School</h4>
+              <p class="timeline-role">SSLC</p>
+              <p class="timeline-date">Score: <strong>80%</strong></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section-padding bg-section">
+      <div class="container">
+        <div class="section-header text-center mb-5" data-aos="fade-up">
+          <span class="section-tag">Certifications</span>
+          <h2 class="section-title">Credentials & Achievements</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="0">
+            <div class="glass-card cert-card h-100">
+              <i class="bi bi-patch-check-fill cert-icon"></i>
+              <h5>IBM</h5>
+              <p>SQL and Relational Databases</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+            <div class="glass-card cert-card h-100">
+              <i class="bi bi-patch-check-fill cert-icon"></i>
+              <h5>Simplilearn</h5>
+              <p>Python Programming</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+            <div class="glass-card cert-card h-100">
+              <i class="bi bi-patch-check-fill cert-icon"></i>
+              <h5>SkillUp</h5>
+              <p>Full Stack Development</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="0">
+            <div class="glass-card cert-card h-100">
+              <i class="bi bi-patch-check-fill cert-icon"></i>
+              <h5>Harvard University</h5>
+              <p>Skills for Public Speaking</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+            <div class="glass-card cert-card h-100">
+              <i class="bi bi-patch-check-fill cert-icon"></i>
+              <h5>Accenture</h5>
+              <p>Software Engineering Simulation</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center mb-5" data-aos="fade-up">
+          <span class="section-tag">Contact</span>
+          <h2 class="section-title">Get In Touch</h2>
+        </div>
+        <div class="row g-5">
+          <div class="col-lg-5" data-aos="fade-right">
+            <div class="glass-card contact-info-card h-100">
+              <h4>Contact Information</h4>
+              <ul class="contact-list">
+                <li>
+                  <i class="bi bi-person-fill"></i>
+                  <div><strong>Name</strong><span>SN Sagar</span></div>
+                </li>
+                <li>
+                  <i class="bi bi-geo-alt-fill"></i>
+                  <div><strong>Location</strong><span>Bengaluru, Karnataka, India</span></div>
+                </li>
+                <li>
+                  <i class="bi bi-envelope-fill"></i>
+                  <div><strong>Email</strong><a href="mailto:snsagar85@gmail.com">snsagar85@gmail.com</a></div>
+                </li>
+                <li>
+                  <i class="bi bi-telephone-fill"></i>
+                  <div><strong>Phone</strong><a href="tel:+917676750352">+91 7676750352</a></div>
+                </li>
+                <li>
+                  <i class="bi bi-linkedin"></i>
+                  <div><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/sagar-sn-6085b3378" target="_blank" rel="noopener noreferrer">sagar-sn-6085b3378</a></div>
+                </li>
+                <li>
+                  <i class="bi bi-github"></i>
+                  <div><strong>GitHub</strong><a href="https://github.com/SNSagar1217/bmicalculator" target="_blank" rel="noopener noreferrer">SNSagar1217</a></div>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-7" data-aos="fade-left">
+            <div class="glass-card contact-form-card">
+              <form id="contactForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="formName" class="form-label">Name</label>
+                    <input type="text" class="form-control custom-input" id="formName" name="name" required placeholder="Your name">
+                  </div>
+                  <div class="col-md-6">
+                    <label for="formEmail" class="form-label">Email</label>
+                    <input type="email" class="form-control custom-input" id="formEmail" name="email" required placeholder="your@email.com">
+                  </div>
+                  <div class="col-12">
+                    <label for="formSubject" class="form-label">Subject</label>
+                    <input type="text" class="form-control custom-input" id="formSubject" name="subject" required placeholder="Subject">
+                  </div>
+                  <div class="col-12">
+                    <label for="formMessage" class="form-label">Message</label>
+                    <textarea class="form-control custom-input" id="formMessage" name="message" rows="5" required placeholder="Your message..."></textarea>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-primary-custom w-100" id="submitBtn">
+                      <span class="btn-text"><i class="bi bi-send me-2"></i>Send Message</span>
+                      <span class="btn-loading d-none"><span class="spinner-border spinner-border-sm me-2"></span>Sending...</span>
+                    </button>
+                    <div id="formAlert" class="alert mt-3 d-none" role="alert"></div>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p class="footer-copy">&copy; 2026 SN Sagar</p>
+        <p class="footer-made">Made with <i class="bi bi-heart-fill text-danger"></i> using HTML, CSS & JavaScript</p>
+        <div class="social-links footer-social">
+          <a href="https://www.linkedin.com/in/sagar-sn-6085b3378" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <i class="bi bi-linkedin"></i>
+          </a>
+          <a href="https://github.com/SNSagar1217" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <i class="bi bi-github"></i>
+          </a>
+          <a href="mailto:snsagar85@gmail.com" aria-label="Email">
+            <i class="bi bi-envelope-fill"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back To Top -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
